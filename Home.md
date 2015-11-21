@@ -1,3 +1,3 @@
 Welcome to the PyomoGallery wiki!
 
-* [The Diet Problem](https://github.com/Pyomo/PyomoGallery/blob/master/diet/DietProblem.ipynb)
+* [The Diet Problem](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/blob/master/diet/DietProblem.ipynb)
