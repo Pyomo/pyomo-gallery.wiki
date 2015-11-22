@@ -1,6 +1,10 @@
 The following modeling examples illustrate the modeling and analysis capabilities of Pyomo on a variety of standard problems.
 ***
 
+Model Examples
 * [The Diet Problem](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/diet/DietProblem.ipynb)
 * [Max Flow](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/maxflow/maxflow.ipynb)
 * [p-Median Problem](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/p_median/p_median.ipynb)
+
+Scripting Examples
+* TBD
