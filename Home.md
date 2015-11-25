@@ -5,6 +5,7 @@ Model Examples
 * [The Diet Problem](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/diet/DietProblem.ipynb)
 * [Max Flow](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/maxflow/maxflow.ipynb)
 * [p-Median Problem](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/p_median/p_median.ipynb)
+* [Transport Problem](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/transport/transport.ipynb)
 
 Scripting Examples
 * TBD
