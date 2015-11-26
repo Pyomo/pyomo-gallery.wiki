@@ -5,6 +5,8 @@ Here are steps for adding an example to the Pyomo Gallery:
 ```
     pip install jupyter
 ```
+* Clone the PyomoGallery repository
+
 * Create a directory for the example
 
 * Launch jupyter to create a notebook:
@@ -13,7 +15,7 @@ Here are steps for adding an example to the Pyomo Gallery:
 ```
 This will be a `*.pynb` file.
 
-* Add a link in the Pyomo Gallery wiki.
+* Create a pull request
 
 ***
 By contributing to this software project, you are agreeing to the following terms and conditions for your contributions:
