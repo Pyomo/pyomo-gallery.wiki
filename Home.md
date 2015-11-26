@@ -9,3 +9,6 @@ Model Examples
 
 Scripting Examples
 * TBD
+
+***
+[Advice for Contributors](https://github.com/Pyomo/PyomoGallery/wiki/Adding-an-Example)
