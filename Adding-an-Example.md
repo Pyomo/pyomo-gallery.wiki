@@ -1,3 +1,4 @@
+***
 Here are steps for adding an example to the Pyomo Gallery:
 
 * Install Jupyter in your Python installation
