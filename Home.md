@@ -8,7 +8,7 @@ Model Examples
 * [Transport Problem](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/transport/transport.ipynb)
 
 Scripting Examples
-* TBD
+* [Loading ASL Results into a Model](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/asl_io/asl_io.ipynb)
 
 ***
 [Advice for Contributors](https://github.com/Pyomo/PyomoGallery/wiki/Adding-an-Example)
