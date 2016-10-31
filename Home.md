@@ -8,7 +8,7 @@ Model Examples
 * [Transport Problem](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/transport/transport.ipynb)
 * [Min-cost-flow](https://github.com/Pyomo/PyomoGallery/wiki/Min-cost-flow)
 * [Network Interdiction](https://github.com/Pyomo/PyomoGallery/wiki/Network-Interdiction)
-
+* [Row Generation and MST](https://github.com/Pyomo/PyomoGallery/wiki/Row-Generation-and-MST)
 Scripting Examples
 * [Loading ASL Results into a Model](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/asl_io/asl_io.ipynb)
 
