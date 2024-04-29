@@ -2,10 +2,10 @@ The following modeling examples illustrate the modeling and analysis capabilitie
 ***
 
 Model Examples
-* [The Diet Problem](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/diet/DietProblem.ipynb)
-* [Max Flow](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/maxflow/maxflow.ipynb)
-* [p-Median Problem](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/p_median/p_median.ipynb)
-* [Transport Problem](http://nbviewer.ipython.org/urls/raw.github.com/Pyomo/PyomoGallery/master/transport/transport.ipynb)
+* [The Diet Problem](https://github.com/Pyomo/PyomoGallery/master/diet/DietProblem.ipynb)
+* [Max Flow](https://github.com/Pyomo/PyomoGallery/master/maxflow/maxflow.ipynb)
+* [p-Median Problem](https://github.com/Pyomo/PyomoGallery/master/p_median/p_median.ipynb)
+* [Transport Problem](https://github.com/Pyomo/PyomoGallery/master/transport/transport.ipynb)
 * [Min-cost-flow](https://github.com/Pyomo/PyomoGallery/wiki/Min-cost-flow)
 * [Network Interdiction](https://github.com/Pyomo/PyomoGallery/wiki/Network-Interdiction)
 * [Row Generation and MST](https://github.com/Pyomo/PyomoGallery/wiki/Row-Generation-and-MST)
