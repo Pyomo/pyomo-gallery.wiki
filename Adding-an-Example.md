@@ -5,7 +5,7 @@ Here are steps for adding an example to the Pyomo Gallery:
 ```
     pip install jupyter
 ```
-* Clone the PyomoGallery repository
+* Clone the pyomo-gallery repository
 
 * Create a directory for the example
 
